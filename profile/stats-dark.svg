@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">BHznJNs&#39; GitHub Stats, Rank: A</title>
-        <desc id="descId">Total Stars Earned: 2175, Total Commits  (last year) : 1667, Total PRs: 90, Total Issues: 88, Contributed to (last year): 27</desc>
+        <desc id="descId">Total Stars Earned: 2175, Total Commits  (last year) : 1667, Total PRs: 90, Total Issues: 88, Contributed to (last year): 26</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -209,7 +209,7 @@
         x="204.01"
         y="12.5"
         data-testid="contribs"
-      >27</text>
+      >26</text>
     </g>
   </g>
     </svg>
