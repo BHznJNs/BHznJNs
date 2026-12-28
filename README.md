@@ -29,6 +29,7 @@ I am a:
   - [lldb-cmake-project-template](https://github.com/BHznJNs/lldb-cmake-project-template)
   - [SenseVoice.cpp-repl](https://github.com/BHznJNs/SenseVoice.cpp-repl)
 - Android & Kotlin learner
+  - [DroidVPS](https://github.com/BHznJNs/DroidVPS-releases)
   - [InputShare-android](https://github.com/BHznJNs/InputShare-android/)
 - CI/CD learner
   - [msix-build](https://github.com/BHznJNs/msix-build)
